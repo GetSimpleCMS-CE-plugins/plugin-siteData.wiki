@@ -2,9 +2,8 @@
 
 Add custom easy to update fields in your site templates, like Phone Number, Email Address, Business Hours, etc.
 
-![data](https://github.com/user-attachments/assets/c8b87d15-7a1d-4ebb-bcbc-7ea29b9e7b7e)
-![settings](https://github.com/user-attachments/assets/9da856de-20e3-4637-bd00-749647630cb6)
-
+![data](https://github.com/user-attachments/assets/8b6f23ee-6381-45b6-9149-d705b6d1a5ce)
+![settings](https://github.com/user-attachments/assets/e50564cf-b91a-487a-b45a-fe39928eafe4)
 
 ## Install:
 * Download and add to /plugins/ folder.
